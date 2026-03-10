@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Google Play game services IDs. Save this file as res/values/games-ids.xml in your project.-->
+<resources>
+
+
+    <!--package_name-->
+    <string name="package_name" translatable="false">com.wheresdachedda.game</string>
+    <!--leaderboard Where's da Chedda?-->
+    <string name="leaderboard_wheres_da_chedda" translatable="false">CgkIkeC5jMEFEAIQAQ</string>
+</resources>
